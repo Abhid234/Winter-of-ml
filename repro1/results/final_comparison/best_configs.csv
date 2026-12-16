@@ -1,0 +1,6 @@
+Optimizer,Config,Average Final Loss
+AdaDelta,"{'lr': 0.5, 'rho': 0.9}",0.0013742454274494951
+RMSProp,"{'lr': 5e-05, 'alpha': 0.99}",0.00167448731104528
+Adam,"{'lr': 5e-05, 'beta1': 0.9, 'beta2': 0.999}",0.00178591964721675
+Nesterov,"{'lr': 0.03, 'momentum': 0.8, 'nesterov': True}",0.002030262858072865
+AdaGrad,{'lr': 0.01},0.002327230052947945
